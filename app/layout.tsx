@@ -4,7 +4,7 @@ import { MainNav } from "@/components/main-nav";
 import { SiteFooter } from "@/components/site-footer";
 
 export const metadata: Metadata = {
-  title: "Momentum — Design studio",
+  title: "Momentum · Design studio",
   description:
     "Momentum is a small studio designing clean, considered websites for ambitious teams.",
 };

@@ -11,7 +11,7 @@ export default function HomePage() {
 
       <p className="mt-5 text-[color:var(--ink)]">
         Momentum is a design and engineering studio in Santa Clara (Silicon Valley).
-        We redesign websites for companies that are sick off losing clients, 
+        We redesign websites for companies that are sick of losing clients, 
         and we build AI automations for teams who shouldn't be doing
         the same thing twice. Two services. Both done well, or not at all.
       </p>
@@ -45,7 +45,7 @@ export default function HomePage() {
         >
           Landing pages start from $5K
         </Link>
-        . AI Automations are priced per project, as they all differ in complexities. 
+        . AI Automations are priced per project, as they all differ in complexity. 
         A typical project will take two to four months. 
         You can pause whenever you want.
       </p>

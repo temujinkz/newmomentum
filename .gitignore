@@ -21,4 +21,4 @@ out/
 .claude/
 
 # project-local extras (font source download lives in public/fonts already)
-inter-display/
+/inter-display/

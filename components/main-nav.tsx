@@ -16,7 +16,7 @@ export function MainNav() {
 
   return (
     <header className="mb-10 flex items-center gap-4 sm:mb-14">
-      <Link href="/" aria-label="Momentum — home" className="shrink-0">
+      <Link href="/" aria-label="Momentum home" className="shrink-0">
         <Image
           src="/logo.png"
           alt="Momentum"
